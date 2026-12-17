@@ -1,0 +1,22 @@
+# basic facts about the project
+[project]
+name = "data-wrangling-titanic"
+version = "0.1.0"
+description = "Cleaning and exploring the Titanic passenger data"
+readme = "README.md"
+requires-python = ">=3.12"
+# packages the notebook needs
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=3.0",
+    "matplotlib>=3.9",
+    "seaborn>=0.13.2",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false

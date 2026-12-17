@@ -1,0 +1,14 @@
+# data is not shared, each lab's README explains how to get it
+data/
+
+# secrets
+.env
+kaggle.json
+
+# python, tool and notebook leftovers
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+dist/

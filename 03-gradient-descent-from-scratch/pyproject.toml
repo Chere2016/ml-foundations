@@ -1,0 +1,26 @@
+# basic facts about the project
+[project]
+name = "math-in-code"
+version = "0.1.0"
+description = "Linear and logistic regression with gradient descent, written in NumPy"
+readme = "README.md"
+requires-python = ">=3.12"
+# packages the notebook needs
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=3.0",
+    "matplotlib>=3.9",
+    # used only to compare with my own model
+    "scikit-learn>=1.10",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "ruff>=0.14"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110
