@@ -1,0 +1,25 @@
+# basic facts about the project
+[project]
+name = "pytorch-mnist"
+version = "0.1.0"
+description = "A neural network trained on MNIST and Fashion-MNIST with a hand-written PyTorch training loop"
+readme = "README.md"
+requires-python = ">=3.12"
+# packages the notebook needs
+dependencies = [
+    "torch>=2.6",
+    "torchvision>=0.21",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+]
+
+# packages needed only to work on the code
+[dependency-groups]
+dev = ["ipykernel", "ruff>=0.14"]
+
+# this is a notebook project, not an installable package
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 110

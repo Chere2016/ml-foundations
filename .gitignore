@@ -1,6 +1,10 @@
 # data is not shared, each lab's README explains how to get it
 data/
 
+# trained models are not shared, the notebook makes them again
+models/
+*.pt
+
 # secrets
 .env
 kaggle.json
